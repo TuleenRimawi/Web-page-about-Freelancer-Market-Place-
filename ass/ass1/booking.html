@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <meta charset="UTF-8">
+<title>Booking</title> 
+</head>
+
+<main>
+    <!-- Main Menu -->
+    <nav>
+        <h2>Main Menu</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="tour-packages.html">Tour Packages</a></li>
+            <li><a href="booking.html">Booking</a></li>           
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="faqpage.html">FAQ Page</a></li>
+            <li><a href="mailto:palestineTravelCompany@palestinetravel.com">Contact</a></li>
+        </ul>
+    </nav>
+    <h1>Book Your Tour</h1>
+    <form action="Successful.html" method="get">
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required><br><br>
+        </fieldset>
+
+        <!-- Travel Dates -->
+        <fieldset>
+            <legend>Travel Dates</legend>
+            <label for="start-date">Start Date:</label>
+            <input type="date" id="start-date" name="start-date" required><br><br>
+
+            <label for="end-date">End Date:</label>
+            <input type="date" id="end-date" name="end-date" required><br><br>
+        </fieldset>
+
+        <!-- Destination & Travelers -->
+        <fieldset>
+            <legend>Destination & Travelers</legend>
+            <label for="destination">Select Destination:</label>
+            <select id="destination" name="destination" required>
+                <option value="">--Select--</option>
+                 <!-- Jerusalem -->
+    <option value="jerusalem">Jerusalem</option>
+    <option value="east-jerusalem">East Jerusalem</option>
+
+    <!-- Northern West Bank -->
+    <option value="jenin">Jenin</option>
+    <option value="tubas">Tubas</option>
+    <option value="tulkarm">Tulkarm</option>
+    <option value="nablus">Nablus</option>
+    <option value="qalqilya">Qalqilya</option>
+    <option value="salfit">Salfit</option>
+    <option value="jericho">Jericho</option>
+
+    <!-- Central West Bank -->
+    <option value="ramallah">Ramallah</option>
+    <option value="al-bireh">Al-Bireh</option>
+    <option value="bethlehem">Bethlehem</option>
+    <option value="hebron">Hebron</option>
+
+    <!-- Gaza Strip -->
+    <option value="gaza-city">Gaza City</option>
+    <option value="khan-younis">Khan Younis</option>
+    <option value="rafah">Rafah</option>
+    <option value="deir-al-balah">Deir al-Balah</option>
+    <option value="jabalia">Jabalia</option>
+
+    <!-- Inside 1948 (Palestinian cities inside Israel) -->
+    <option value="haifa">Haifa</option>
+    <option value="jaffa">Jaffa / Yafo</option>
+    <option value="akko">Acre / Akka</option>
+    <option value="nazareth">Nazareth</option>
+    <option value="lod">Lod / Lydda</option>
+    <option value="ramla">Ramla</option>
+    <option value="safed">Safed / Tzfat</option>
+
+            </select><br><br>
+
+            <label for="travelers">Number of Travelers:</label>
+            <select id="travelers" name="travelers" required>
+                <option value="">--Select--</option>
+                <option value="1">1</option>
+                <option value="2-4">2-4</option>
+                <option value="5-10">5-10</option>
+                <option value="10+">10+</option>
+            </select><br><br>
+        </fieldset>
+
+        <!-- Tour Type -->
+        <fieldset>
+            <legend>Tour Type</legend>
+            <input type="radio" id="group" name="tour-type" value="group" required>
+            <label for="group">Group Tour</label><br>
+
+            <input type="radio" id="private" name="tour-type" value="private">
+            <label for="private">Private Tour</label><br>
+
+            <input type="radio" id="custom" name="tour-type" value="custom">
+            <label for="custom">Custom Tour</label><br><br>
+        </fieldset>
+
+        <!-- Additional Services -->
+        <fieldset>
+            <legend>Additional Services</legend>
+            <input type="checkbox" id="hotel" name="services" value="hotel">
+            <label for="hotel">Hotel Booking</label><br>
+
+            <input type="checkbox" id="guide" name="services" value="guide">
+            <label for="guide">Tour Guide</label><br>
+
+            <input type="checkbox" id="transport" name="services" value="transport">
+            <label for="transport">Transportation</label><br>
+
+            <input type="checkbox" id="meals" name="services" value="meals">
+            <label for="meals">Meals</label><br><br>
+        </fieldset>
+
+        <!-- Special Requests -->
+        <fieldset>
+            <legend>Special Requests / Comments</legend>
+            <label for="requests">Your Requests:</label><br>
+            <textarea id="requests" name="requests" rows="4" cols="50" placeholder="Enter any special requests or comments here..."></textarea>
+        </fieldset>
+
+        <!-- Submit / Reset -->
+        <input type="submit" value="Submit Booking">
+        <a href="Successful.html"></a>
+        <input type="reset" value="Reset Form">
+    </form>
+</main>
